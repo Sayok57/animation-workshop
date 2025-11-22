@@ -1,0 +1,113 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    color: lightgray;
+}
+.main{
+    animation-name: scroll;
+    animation-duration: 3000ms;
+    animation-timing-function: ease-in-out;
+    animation-fill-mode: forwards;
+    display: flex;
+    flex-direction: row;
+    width: 3000px;
+    padding-top: 200px;
+    gap: 14px;
+    justify-content: center;
+}
+.gray-square2{
+    animation-name: scale;
+    animation-delay: 800ms;
+    animation-duration: 1300ms;
+    animation-timing-function: ease-in-out;
+    width: 200px;
+    height: 400px;
+    border-radius: 20px;
+    background-color: gray;
+}
+.gray-square3{
+    animation-name: scale;
+    animation-delay: 1700ms;
+    animation-duration: 1700ms;
+    animation-timing-function: ease-in-out;
+    width: 200px;
+    height: 400px;
+    border-radius: 20px;
+    background-color: gray;
+}
+.gray-square{
+    animation-name: scale2;
+    animation-duration: 500ms;
+    animation-timing-function: ease-in-out;
+    animation-fill-mode: forwards;
+    width: 200px;
+    height: 400px;
+    border-radius: 20px;
+    background-color: gray;
+}
+.blue-square{
+    animation-name: scale2;
+    animation-duration: 500ms;
+    animation-timing-function: ease-in-out;
+    animation-fill-mode: forwards;
+    width: 200px;
+    height: 400px;
+    border-radius: 20px;
+    background-color: lightblue;
+}
+.green-square{
+    animation-name: scale2;
+    animation-duration: 500ms;
+    animation-timing-function: ease-in-out;
+    animation-fill-mode: forwards;
+    width: 200px;
+    height: 400px;
+    border-radius: 20px;
+    background-color: greenyellow;
+}
+.green-square2{
+    animation-name: scale;
+    animation-delay: 1500ms;
+    animation-duration: 700ms;
+    animation-timing-function: ease-in-out;
+    animation-fill-mode: forwards;
+    width: 200px;
+    height: 400px;
+    border-radius: 20px;
+    background-color: greenyellow;
+}
+@keyframes scroll{
+    from{
+        transform: translateX();
+    }
+    50%{
+        transform: translateX(-2000px);
+    }
+    75%{
+        transform: translateX(-1500px);
+   }
+   100%{
+    transform: translateX(0);
+   }
+}
+@keyframes scale{
+    from{
+        transform: scale();
+    }
+    to{
+        transform: scale(1.15);
+    }
+}
+@keyframes scale2{
+    from{
+        transform: scale();
+    }
+    to{
+        transform: scale(0.85);
+    }
+}
+
+
